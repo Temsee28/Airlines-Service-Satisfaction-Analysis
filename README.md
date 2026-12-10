@@ -105,9 +105,9 @@ Based on the dashboard analysis, the following insights were identified:
 
 | File Name | Description |
 |---|---|
-| `https://github.com/Temsee28/Airlines-Service-Satisfaction-Analysis/blob/main/Airline_Service_Satisfaction_Analysis.pbix` | Power BI Dashboard |
+| `Airline_Service_Satisfaction_Analysis.pbix` | Power BI Dashboard |
 | `Airlines_data.csv` | Dataset |
-| `Dashboard_1_Airline_Satisfaction_Overview.png` | Dashboard Screenshot |
+| `Screenshot_dashboard.png` | Dashboard Screenshot |
 
 ## 10. Conclusion
 
